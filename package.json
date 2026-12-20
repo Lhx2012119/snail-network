@@ -1,0 +1,11 @@
+{
+  "name": "snail-network",
+  "version": "1.0.0",
+  "description": "Snail Network chat backend",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node --check server/server.js"
+  },
+  "license": "ISC"
+}

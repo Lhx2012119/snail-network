@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: snail-network
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server/server.js
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: DATA_DIR
+        value: /var/data/snail-network
+      - key: ADMIN_PASSWORD
+        value: CHANGE_ME_123
